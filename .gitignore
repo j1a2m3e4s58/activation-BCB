@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+src/frontend/node_modules/
+
+# Build output
+dist/
+src/frontend/dist/
+src/backend/dist/
+
+# Motoko / Mops local cache
+.mops/
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+src/frontend/vite-dev.out.log
+src/frontend/vite-dev.err.log
+
+# Environment / local-only overrides
+.env
+.env.*
+src/frontend/.env
+src/frontend/.env.*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo

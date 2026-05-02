@@ -1,0 +1,27 @@
+{
+  "name": "@caffeine/template-app",
+  "type": "module",
+  "engines": {
+    "node": ">=16.0.0",
+    "pnpm": ">=7.0.0",
+    "npm": "please use pnpm"
+  },
+  "scripts": {
+    "build": "pnpm -r --if-present run build",
+    "typecheck": "pnpm -r --if-present run typecheck",
+    "check": "pnpm -r --if-present run check",
+    "fix": "pnpm -r --if-present run fix",
+    "bindgen": "icp-bindgen --did-file ./src/backend/dist/backend.did --out-dir ./src/frontend/src/declarations --actor-interface-file --declarations-flat --force",
+    "publication:sync": "python scripts/sync_publication_data.py",
+    "reactivation:sync": "python scripts/sync_dormant_data.py"
+  },
+  "devDependencies": {
+    "@icp-sdk/bindgen": "^0.3.0",
+    "@icp-sdk/core": "~4.1.1",
+    "ic-mops": "^2.12.2",
+    "sharp": "^0.34.4"
+  },
+  "dependencies": {
+    "@caffeineai/core-infrastructure": "^0.2.0"
+  }
+}
